@@ -1,6 +1,6 @@
 cask "lightpaper" do
-  version "0.1.20"
-  sha256 "edfefd8095904dc50f3308d99959ccdf79013f8df155c473270f99eace0e2d23"
+  version "0.1.21"
+  sha256 "3449d23fceb7ff9c89a7b36f61f0024722c85ec71f26946a38d002ea194bf330"
 
   url "https://github.com/dmitri-b/lightpaper/releases/download/v#{version}/Lightpaper.saver.zip"
   name "Lightpaper"
